@@ -1,0 +1,7 @@
+# Ignore Jupyter's hidden folder
+.ipynb_checkpoints/
+
+# Ignore Power BI temporary and recovery files
+*.pbit
+*.pbix.pbi
+*.pbix.pbi.ini
